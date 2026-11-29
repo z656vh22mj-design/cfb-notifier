@@ -1,9 +1,17 @@
 {
-  "updated_at": "Nov 28, 2026 at 04:25 PM CST",
+  "updated_at": "Nov 28, 2026 at 09:10 PM CST",
   "active_games": [
     {
-      "str": "\ud83d\udea8 **Q4 7:11**  |  **TROY** 7 @ **ARST** 14 `[ESPN+]`\n\u2514 *(Diff: 7 pts)*  `[532.0 pts]`",
-      "watch_score": 532.0
+      "str": "\ud83d\udd25 **Q3 3:14**  |  **#24 WASH** 20 @ **#12 ORE** 13 `[NBC]`\n\u2514 *(Diff: 7 pts)*  `[1488.0 pts]`",
+      "watch_score": 1488.0
+    },
+    {
+      "str": "\ud83d\udea8 **OT1 0:00**  |  **KU** 34 @ **OKST** 34 `[ESPN2]`\n\u2514 *(Diff: 0 pts)*  `[850.0 pts]`",
+      "watch_score": 850.0
+    },
+    {
+      "str": "\ud83d\udd25 **Q3 7:44**  |  **AUB** 21 @ **#6 ALA** 23 `[ABC]`\n\u2514 *(Diff: 2 pts)*  `[568.0 pts]`",
+      "watch_score": 568.0
     }
   ]
 }
